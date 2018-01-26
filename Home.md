@@ -17,7 +17,7 @@ You can install the EmbyCon Addon from the official Kodi addon repository.
  
 https://youtu.be/224zVA-T7fw
  
-[size=5][b]Beta (Test) Version[/b][/size]
+### **Beta (Test) Version**
  
 If you want to try the beta test version you can download the following zip and then in Kodi under Addons select install from ZIP and install the Beta Repository
  
@@ -25,7 +25,7 @@ If you want to try the beta test version you can download the following zip and 
  
 Once the Beta Repository is installed in Kodi you can select Install addon from repository and select the "Emby Beta Repository", under video add-ons select EmbyCon.
  
-[size=5][b]A Little History[/b][/size]
+### **A Little History**
 
 The current Emby for Kodi addon has had a number of iterations over the years, it goes back a long way, all the way back to XBMB3C which was based on a Plex addon from that era.
 
@@ -53,7 +53,7 @@ In September 2014 I cut a new addon from the even then old source of the addon w
 
 I have now update that addon and renamed it to EmbyCon, it uses the old server client approach to display media items you have on your Emby server and allows you to play them back.
  
-[size=5][b]Double Prompt for Resume[/b][/size]
+### **Double Prompt for Resume**
  
 Unfortunately this is an issue with the way the addon works and integrates with Kodi, the only way around this is to set the default select action for videos in the Kodi settings.
 [LIST=1]
@@ -64,7 +64,7 @@ Unfortunately this is an issue with the way the addon works and integrates with 
 [/LIST]
 With either of these you will still get the Addon resume question but you will not get the built in Kodi resume one.
  
-[size=5][b]Home Screen Integration[/b][/size]
+### **Home Screen Integration**
  
 Due to the fact this addon does not populate the built in Kodi database none of the built in home screen widgets work by default. This is because Kodi does not know about your content.
  
@@ -72,7 +72,7 @@ There are two ways to fix this, one way is to use a Kodi Skin that allows you to
  
 The other way is to edit the skin home screen file directly.
  
-[size=5][b]Editing the Default Skins (Estuary) Home Screen (Adding Emby Menu Items)[/b][/size]
+### **Editing the Default Skins (Estuary) Home Screen (Adding Emby Menu Items)**
  
 For the default Skin (Estuary) we can do this by adding custom menu items to the home screen, this requires editing the default skin Home.xml file. The easiest way to do this is use the packaged Home.xml file that comes with the EmbyCon addon.
  
@@ -89,7 +89,7 @@ Windows
 xcopy /Y "%APPDATA%\Kodi\addons\plugin.video.embycon\resources\skins\skin.estuary\xml\Home-17.6.xml" "%APPDATA%\Kodi\addons\skin.estuary\xml\Home.xml"[/code]
 https://www.youtube.com/watch?v=ueukOCfDgm8
  
-[size=5][b]Setup the Titan skin and menus[/b][/size]
+### **Setup the Titan skin and menus**
  
  - Install EmbyCon addon
  - Install Titan skin
