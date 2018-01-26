@@ -14,8 +14,10 @@ You can install the EmbyCon Addon from the official Kodi addon repository.
  - Select "Video add-ons"
  - Select "EmbyCon" from the video add-on list
  - Select "Install"
- 
-https://youtu.be/224zVA-T7fw
+
+Watch the Youtube Video
+
+[![Youtube Video](https://img.youtube.com/vi/224zVA-T7fw/0.jpg)](https://www.youtube.com/watch?v=224zVA-T7fw)
  
 ### **Beta (Test) Version**
  
