@@ -1,10 +1,10 @@
-[size=5][b]What is EmbyCon[/b][/size]
+**## What is EmbyCon?**
 
 EmbyCon is a Kodi addon that allows you to browse and play back your Movie and TV Shows from your Emby media server.
 
 It can play items directly from your file share if you have your paths set up correctly or also using Direct HTTP streaming or HTTP Transcode streaming at a bitrate and resolution you set.
 
-[size=5][b]Installing EmbyCon[/b][/size]
+**## Installing EmbyCon**
  
 You can install the EmbyCon Addon from the official Kodi addon repository. 
  
