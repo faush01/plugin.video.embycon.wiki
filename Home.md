@@ -23,7 +23,7 @@ Watch the Youtube Video
  
 If you want to try the beta test version you can download the following zip and then in Kodi under Addons select install from ZIP and install the Beta Repository
  
-[url=https://embydata.com/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.emby.kodi-1.0.5.zip]https://embydata.com/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.emby.kodi-1.0.5.zip[/url]
+https://embydata.com/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.emby.kodi-1.0.5.zip
  
 Once the Beta Repository is installed in Kodi you can select Install addon from repository and select the "Emby Beta Repository", under video add-ons select EmbyCon.
  
@@ -32,13 +32,16 @@ Once the Beta Repository is installed in Kodi you can select Install addon from 
 The current Emby for Kodi addon has had a number of iterations over the years, it goes back a long way, all the way back to XBMB3C which was based on a Plex addon from that era.
 
 One Year anniversary (10/24/2014):
-[url=https://emby.media/one-year-of-developing-xbmb3c.html]https://emby.media/one-year-of-developing-xbmb3c.html[/url]
+
+https://emby.media/one-year-of-developing-xbmb3c.html
 
 So that gives it a starting date of around October 2013. The release post form @xnappo:
-[url=https://emby.media/community/index.php?/topic/2108-xbmb3c-media-browser-addon-for-xbmc/]https://emby.media/community/index.php?/topic/2108-xbmb3c-media-browser-addon-for-xbmc/[/url]
+
+https://emby.media/community/index.php?/topic/2108-xbmb3c-media-browser-addon-for-xbmc/
 
 And the first initial commit to the original XBMB3C:
-[url=https://github.com/MediaBrowser/MediaBrowser.Kodi/commit/6e3b8b0525d065c8359cf4c986161de12551f3f7]https://github.com/MediaBrowser/MediaBrowser.Kodi/commit/6e3b8b0525d065c8359cf4c986161de12551f3f7[/url]
+
+https://github.com/MediaBrowser/MediaBrowser.Kodi/commit/6e3b8b0525d065c8359cf4c986161de12551f3f7
 
 Over time we switch from using the server interaction for each directory view to using the built in Kodi DB and a sync method to keep the Emby and Kodi DBs in sync. We also changed the name from XBMB3C to Emby for Kodi.
 
@@ -58,12 +61,12 @@ I have now update that addon and renamed it to EmbyCon, it uses the old server c
 ### **Double Prompt for Resume**
  
 Unfortunately this is an issue with the way the addon works and integrates with Kodi, the only way around this is to set the default select action for videos in the Kodi settings.
-[LIST=1]
-[*]In Kodi under on the Settings page select "Media Settings"[/*]
-[*]Then on the left select "Video"[/*]
-[*]On the right select "Default select action"[/*]
-[*]Then select either "Resume" or "Show information"[/*]
-[/LIST]
+
+- In Kodi under on the Settings page select "Media Settings"
+- Then on the left select "Video"
+- On the right select "Default select action"
+- Then select either "Resume" or "Show information"
+
 With either of these you will still get the Addon resume question but you will not get the built in Kodi resume one.
  
 ### **Home Screen Integration**
@@ -84,12 +87,18 @@ The following is for Kodi 17.3
  
 Libreelec
 Log into Libreelec and run the following commands and then restart Libreelec.
-[code=auto:0]cp -r /usr/share/kodi/addons/skin.estuary /storage/.kodi/addons
-cp /storage/.kodi/addons/plugin.video.embycon/resources/skins/skin.estuary/xml/Home-17.6.xml /storage/.kodi/addons/skin.estuary/xml/Home.xml[/code]
+
+`cp -r /usr/share/kodi/addons/skin.estuary /storage/.kodi/addons`
+
+`cp /storage/.kodi/addons/plugin.video.embycon/resources/skins/skin.estuary/xml/Home-17.6.xml /storage/.kodi/addons/skin.estuary/xml/Home.xml`
+
 Windows
-[code=auto:0]xcopy /S /Y "c:\Program Files (x86)\Kodi\addons\skin.estuary\*" "%APPDATA%\Kodi\addons\skin.estuary\"
-xcopy /Y "%APPDATA%\Kodi\addons\plugin.video.embycon\resources\skins\skin.estuary\xml\Home-17.6.xml" "%APPDATA%\Kodi\addons\skin.estuary\xml\Home.xml"[/code]
-https://www.youtube.com/watch?v=ueukOCfDgm8
+
+`xcopy /S /Y "c:\Program Files (x86)\Kodi\addons\skin.estuary\*" "%APPDATA%\Kodi\addons\skin.estuary\"`
+
+`xcopy /Y "%APPDATA%\Kodi\addons\plugin.video.embycon\resources\skins\skin.estuary\xml\Home-17.6.xml" "%APPDATA%\Kodi\addons\skin.estuary\xml\Home.xml"`
+
+[![Youtube Video](https://img.youtube.com/vi/ueukOCfDgm8/0.jpg)](https://www.youtube.com/watch?v=ueukOCfDgm8)
  
 ### **Setup the Titan skin and menus**
  
@@ -101,6 +110,7 @@ https://www.youtube.com/watch?v=ueukOCfDgm8
  - Restart Kodi
  - Add new menu items to Titan
  - Add Widgets to the menu items
- 
-https://www.youtube.com/watch?v=swxQd50XlK4
+
+[![Youtube Video](https://img.youtube.com/vi/swxQd50XlK4/0.jpg)](https://www.youtube.com/watch?v=swxQd50XlK4)
+
 
