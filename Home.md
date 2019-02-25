@@ -23,7 +23,7 @@ Watch the Youtube Video
  
 If you want to try the beta test version you can download the following zip and then in Kodi under Addons select install from ZIP and install the Beta Repository
  
-https://embydata.com/downloads/addons/xbmb3c/kodi-beta-repo/repository.beta.emby.kodi-1.0.5.zip
+http://kodi.emby.media/
  
 Once the Beta Repository is installed in Kodi you can select Install addon from repository and select the "Emby Beta Repository", under video add-ons select EmbyCon.
  
