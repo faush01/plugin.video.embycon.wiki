@@ -1,8 +1,8 @@
 ### **What is EmbyCon?**
 
-EmbyCon is a Kodi addon that allows you to browse and play back your Movie and TV Shows from your Emby media server.
+EmbyCon is a Kodi addon that allows you to browse and play back your media from your Emby media server.
 
-It can play items directly from your file share if you have your paths set up correctly or also using Direct HTTP streaming or HTTP Transcode streaming at a bitrate and resolution you set.
+It can play items directly from your file shares or using HTTP direct streaming or HTTP Transcode streaming at a bitrate and resolution you set.
 
 ### **Installing EmbyCon**
  
@@ -45,72 +45,25 @@ https://github.com/MediaBrowser/MediaBrowser.Kodi/commit/6e3b8b0525d065c8359cf4c
 
 Over time we switch from using the server interaction for each directory view to using the built in Kodi DB and a sync method to keep the Emby and Kodi DBs in sync. We also changed the name from XBMB3C to Emby for Kodi.
 
-All in all the addon is so much better than it was back then, it has a lot of features and the integration with the Kodi DB makes it fast. There have been some outstanding devs on the project over this time and the quality and quantity of work they have been able to achieve is very impressive. What has impressed me the most is the collaboration here on the forum the team has kept up.
+The addon is so much better than it was back when it started, it has a lot of features and the integration with the Kodi DB makes it fast. There have been some outstanding devs on the project over this time and the quality and quantity of work they have been able to achieve is very impressive. What has impressed me the most is the collaboration here on the forum the team has kept up.
 
-The only draw back for me that has cropped up is perhaps the complexity and for lack of a better word, weight of the addon. With each new feature that was added more code, more complexity and more weight was added. In this case the initial sync of data I am considering as weight, time spent on setting up and configuration.
+The only draw back for me that has cropped up is the complexity. With each new feature that was added more code, more complexity and more overhead was added.
 
-Yes the addon is great and I use it on a daily basis, it works and works very well. However I want options.
+Yes the addon is great, however I wanted a light weight quick to set up option.
 
-I want a light weight addon with a cut back feature set, simple setup and simple install. I dont want it to take over the Kodi DB and I want it to just work to play back my collection. I would also love it to be in the official Kodi repo.
-
-With all of this in mind a went back to a project I had on the go a few years back, it was using an early cut of the original XBMB3C addon way back from the day it was just a simple display and playback addon.
-In September 2014 I cut a new addon from the even then old source of the addon we had at that time. This was a simple addon with a simple goal, display media items from Emby and allow a user to play them back.
+With this in mind a went back to a project I had started a few years back, it was using an early cut of the original XBMB3C addon way back from the day it was just a simple display and playback addon.
+In September 2014 I cut a new addon from the original source of the addon we had at that time. This was a simple addon with a simple goal, display media items from Emby and allow a user to play them back.
 
 I have now update that addon and renamed it to EmbyCon, it uses the old server client approach to display media items you have on your Emby server and allows you to play them back.
- 
-### **Double Prompt for Resume**
- 
-Unfortunately this is an issue with the way the addon works and integrates with Kodi, the only way around this is to set the default select action for videos in the Kodi settings.
-
-- In Kodi under on the Settings page select "Media Settings"
-- Then on the left select "Video"
-- On the right select "Default select action"
-- Then select either "Resume" or "Show information"
-
-With either of these you will still get the Addon resume question but you will not get the built in Kodi resume one.
  
 ### **Home Screen Integration**
  
 Due to the fact this addon does not populate the built in Kodi database none of the built in home screen widgets work by default. This is because Kodi does not know about your content.
  
-There are two ways to fix this, one way is to use a Kodi Skin that allows you to set up custom menu items and select video addon targets, this means you can set up a customised menu to allow you to select you movies from Emby. The Kodi Titan is a great example of this.
+There are a few ways to fix this, one way is to use a Kodi Skin that allows you to set up custom menu items and select video addon targets, this means you can set up a customised menu to allow you to select you movies from Emby.
  
-The other way is to edit the skin home screen file directly.
- 
-### **Editing the Default Skins (Estuary) Home Screen (Adding Emby Menu Items)**
- 
-For the default Skin (Estuary) we can do this by adding custom menu items to the home screen, this requires editing the default skin Home.xml file. The easiest way to do this is use the packaged Home.xml file that comes with the EmbyCon addon.
- 
-In 2 simple commands you can create a copy of the default skin and update it to use the packaged Home screen Home.xml file that comes with the EmbyCon addon.
- 
-The following is for Kodi 17.3
- 
-Libreelec
-Log into Libreelec and run the following commands and then restart Libreelec.
+Another way is to use the EmbyCon skin Cloner add-on, this will clone the default skin and add some menu items for you Emby Movies and TV Shows.
 
-`cp -r /usr/share/kodi/addons/skin.estuary /storage/.kodi/addons`
-
-`cp /storage/.kodi/addons/plugin.video.embycon/resources/skins/skin.estuary/xml/Home-17.6.xml /storage/.kodi/addons/skin.estuary/xml/Home.xml`
-
-Windows
-
-`xcopy /S /Y "c:\Program Files (x86)\Kodi\addons\skin.estuary\*" "%APPDATA%\Kodi\addons\skin.estuary\"`
-
-`xcopy /Y "%APPDATA%\Kodi\addons\plugin.video.embycon\resources\skins\skin.estuary\xml\Home-17.6.xml" "%APPDATA%\Kodi\addons\skin.estuary\xml\Home.xml"`
-
-[![Youtube Video](https://img.youtube.com/vi/ueukOCfDgm8/0.jpg)](https://www.youtube.com/watch?v=ueukOCfDgm8)
- 
-### **Setup the Titan skin and menus**
- 
- - Install EmbyCon addon
- - Install Titan skin
- - Set menu to single row (Optional)
- - Turn on "smart shortcuts" for favourties in Titan skin settings
- - Add favourites for EmbyCon menu items (press the 'C' key to bring up the items context menu)
- - Restart Kodi
- - Add new menu items to Titan
- - Add Widgets to the menu items
-
-[![Youtube Video](https://img.youtube.com/vi/swxQd50XlK4/0.jpg)](https://www.youtube.com/watch?v=swxQd50XlK4)
+Or you could use the Embuary skin that has built in support for EmbyCon out if the box.
 
 
